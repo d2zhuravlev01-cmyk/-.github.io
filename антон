@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Скачать Roblox — официальный сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0b0e1a;
+            padding: 20px;
+            background-image:
+                radial-gradient(circle at 20% 30%, #1b2a5a 0%, #0a0e1a 70%),
+                repeating-linear-gradient(45deg, rgba(255, 215, 0, 0.02) 0px, rgba(255, 215, 0, 0.02) 30px, transparent 30px, transparent 60px);
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            animation: floatUp linear infinite;
+            opacity: 0.4;
+        }
+
+        .particle:nth-child(1) { width: 8px; height: 8px; left: 10%; bottom: -10%; background: #ffd700; box-shadow: 0 0 20px #ffd700; animation-duration: 14s; animation-delay: 0s; }
+        .particle:nth-child(2) { width: 12px; height: 12px; left: 30%; bottom: -10%; background: #4fc3f7; box-shadow: 0 0 25px #4fc3f7; animation-duration: 18s; animation-delay: 2s; }
+        .particle:nth-child(3) { width: 6px; height: 6px; left: 50%; bottom: -10%; background: #ff6b6b; box-shadow: 0 0 15px #ff6b6b; animation-duration: 12s; animation-delay: 4s; }
+        .particle:nth-child(4) { width: 16px; height: 16px; left: 70%; bottom: -10%; background: #69db7c; box-shadow: 0 0 30px #69db7c; animation-duration: 20s; animation-delay: 1s; }
+        .particle:nth-child(5) { width: 10px; height: 10px; left: 90%; bottom: -10%; background: #da77f2; box-shadow: 0 0 20px #da77f2; animation-duration: 16s; animation-delay: 3s; }
+        .particle:nth-child(6) { width: 14px; height: 14px; left: 20%; bottom: -10%; background: #ffd93d; box-shadow: 0 0 25px #ffd93d; animation-duration: 22s; animation-delay: 5s; }
+        .particle:nth-child(7) { width: 9px; height: 9px; left: 60%; bottom: -10%; background: #74c0fc; box-shadow: 0 0 18px #74c0fc; animation-duration: 15s; animation-delay: 7s; }
+        .particle:nth-child(8) { width: 18px; height: 18px; left: 80%; bottom: -10%; background: #ff922b; box-shadow: 0 0 35px #ff922b; animation-duration: 19s; animation-delay: 2.5s; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg) scale(0.5); opacity: 0; }
+            10% { opacity: 0.5; }
+            90% { opacity: 0.5; }
+            100% { transform: translateY(-110vh) rotate(720deg) scale(1.2); opacity: 0; }
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(10, 14, 30, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 60px;
+            padding: 50px 40px;
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8), 0 0 0 2px rgba(255, 215, 0, 0.05);
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .container:hover {
+            border-color: rgba(255, 215, 0, 0.4);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.9), 0 0 40px rgba(255, 215, 0, 0.05);
+        }
+
+        .logo {
+            font-family: 'Bangers', cursive;
+            font-size: 3.8rem;
+            letter-spacing: 4px;
+            background: linear-gradient(135deg, #ffd700 0%, #ffb347 50%, #ff6b00 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 40px rgba(255, 215, 0, 0.2);
+            line-height: 1.1;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #8892c0;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            font-weight: 400;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+            padding-bottom: 20px;
+        }
+
+        .subtitle span {
+            color: #ffd700;
+            font-weight: 600;
+        }
+
+        .image-wrapper {
+            position: relative;
+            margin: 20px auto 35px;
+            max-width: 550px;
+            border-radius: 40px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 0 2px rgba(255, 215, 0, 0.15);
+            transition: 0.4s;
+            background: #1a1f35;
+        }
+
+        .image-wrapper:hover {
+            transform: scale(1.02);
+            box-shadow: 0 30px 80px rgba(255, 215, 0, 0.15), 0 0 0 3px rgba(255, 215, 0, 0.3);
+        }
+
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: 0.4s;
+        }
+
+        .image-wrapper .badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(4px);
+            padding: 8px 18px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            color: #ffd700;
+            border: 1px solid #ffd70055;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .download-section {
+            margin: 35px 0 20px;
+        }
+
+        .download-title {
+            font-family: 'Bangers', cursive;
+            font-size: 2.8rem;
+            color: #ffffff;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .download-title .highlight {
+            color: #ffd700;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.3);
+        }
+
+        .download-desc {
+            color: #aab4e6;
+            font-size: 1rem;
+            margin-bottom: 25px;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            background: linear-gradient(135deg, #ffd700 0%, #f0a500 100%);
+            border: none;
+            padding: 18px 48px;
+            border-radius: 80px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: #0b0e1a;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 32px rgba(255, 215, 0, 0.3);
+            text-decoration: none;
+            letter-spacing: 1px;
+            border: 2px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .btn-download:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 16px 48px rgba(255, 215, 0, 0.5);
+            background: linear-gradient(135deg, #ffe066 0%, #ffb300 100%);
+        }
+
+        .btn-download:active {
+            transform: scale(0.97);
+        }
+
+        .btn-download .icon {
+            font-size: 1.8rem;
+            line-height: 1;
+        }
+
+        .info-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .info-item {
+            color: #6a74a0;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .info-item .dot {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background: #ffd700;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #ffd700;
+        }
+
+        .info-item strong {
+            color: #c8d0f0;
+            font-weight: 600;
+        }
+
+        .versions {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .version-tag {
+            background: rgba(255, 215, 0, 0.08);
+            border: 1px solid rgba(255, 215, 0, 0.15);
+            padding: 4px 18px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            color: #aab4e6;
+            letter-spacing: 0.5px;
+        }
+
+        .version-tag.active {
+            background: rgba(255, 215, 0, 0.15);
+            border-color: #ffd700;
+            color: #ffd700;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 30px 20px;
+                border-radius: 40px;
+            }
+
+            .logo {
+                font-size: 2.6rem;
+            }
+
+            .download-title {
+                font-size: 2rem;
+            }
+
+            .btn-download {
+                padding: 14px 32px;
+                font-size: 1.1rem;
+                gap: 12px;
+                width: 100%;
+                justify-content: center;
+            }
+
+            .image-wrapper {
+                border-radius: 28px;
+            }
+
+            .image-wrapper .badge {
+                top: 12px;
+                right: 12px;
+                font-size: 0.6rem;
+                padding: 4px 12px;
+            }
+
+            .info-row {
+                flex-direction: column;
+                gap: 12px;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .logo {
+                font-size: 2rem;
+            }
+            .download-title {
+                font-size: 1.6rem;
+            }
+            .btn-download {
+                font-size: 1rem;
+                padding: 12px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="container">
+
+        <h1 class="logo">⚡ ROBLOX</h1>
+        <p class="subtitle">
+            <span>✦</span> Играй, создавай, общайся <span>✦</span>
+        </p>
+
+        <div class="image-wrapper">
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Roblox_Logo_2022.svg/1200px-Roblox_Logo_2022.svg.png"
+                alt="Roblox — официальный логотип"
+                loading="lazy"
+            />
+            <div class="badge">🎮 Официально</div>
+        </div>
+
+        <div class="download-section">
+            <h2 class="download-title">
+                Скачать <span class="highlight">Roblox</span>
+            </h2>
+            <p class="download-desc">
+                Присоединяйся к миллионам игроков по всему миру.
+                Установи игру и начни своё приключение прямо сейчас!
+            </p>
+
+            <a
+                href="#"
+                class="btn-download"
+                onclick="alert('🚀 Скачивание Roblox началось!\n(в реальном проекте ссылка вела бы на установочный файл)'); return false;"
+            >
+                <span class="icon">⬇️</span>
+                Скачать бесплатно
+            </a>
+
+            <div class="versions">
+                <span class="version-tag active">Windows 10/11</span>
+                <span class="version-tag">macOS</span>
+                <span class="version-tag">Android</span>
+                <span class="version-tag">iOS</span>
+                <span class="version-tag">Xbox</span>
+            </div>
+        </div>
+
+        <div class="info-row">
+            <span class="info-item">
+                <span class="dot"></span>
+                <strong>200+</strong> млн игроков
+            </span>
+            <span class="info-item">
+                <span class="dot"></span>
+                <strong>Бесплатно</strong> без ограничений
+            </span>
+            <span class="info-item">
+                <span class="dot"></span>
+                Версия <strong>2.628.0</strong>
+            </span>
+            <span class="info-item">
+                <span class="dot"></span>
+                🔒 Безопасно
+            </span>
+        </div>
+
+        <p style="margin-top: 25px; font-size: 0.7rem; color: #3d4570; letter-spacing: 0.5px;">
+            © 2026 Roblox Corporation. Все права защищены.
+            <br style="display: none;" />
+            <span style="display: inline-block; margin-top: 4px;">Сайт создан фанатами для фанатов ❤️</span>
+        </p>
+
+    </div>
